@@ -1,0 +1,57 @@
+{
+  "row_limits": {
+    "max_train_rows": 120000,
+    "max_test_rows": 60000,
+    "val_size": 0.2
+  },
+  "splits": [
+    {
+      "name": "cic_train",
+      "total_rows": 96000,
+      "positive_rows": 26864,
+      "negative_rows": 69136,
+      "positive_fraction": 0.2798333333333333,
+      "negative_fraction": 0.7201666666666666
+    },
+    {
+      "name": "cic_val",
+      "total_rows": 24000,
+      "positive_rows": 6716,
+      "negative_rows": 17284,
+      "positive_fraction": 0.2798333333333333,
+      "negative_fraction": 0.7201666666666666
+    },
+    {
+      "name": "cic_test",
+      "total_rows": 60000,
+      "positive_rows": 21701,
+      "negative_rows": 38299,
+      "positive_fraction": 0.36168333333333336,
+      "negative_fraction": 0.6383166666666666
+    },
+    {
+      "name": "unsw_train",
+      "total_rows": 65865,
+      "positive_rows": 36265,
+      "negative_rows": 29600,
+      "positive_fraction": 0.5505959158885599,
+      "negative_fraction": 0.44940408411144006
+    },
+    {
+      "name": "unsw_val",
+      "total_rows": 16467,
+      "positive_rows": 9067,
+      "negative_rows": 7400,
+      "positive_fraction": 0.550616384283719,
+      "negative_fraction": 0.44938361571628105
+    },
+    {
+      "name": "unsw_test",
+      "total_rows": 60000,
+      "positive_rows": 40785,
+      "negative_rows": 19215,
+      "positive_fraction": 0.67975,
+      "negative_fraction": 0.32025
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local datasets: keep these outside GitHub and document download paths in README.
+/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv
+/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv
+/UNSW_NB15_training-set.csv
+/UNSW_NB15_testing-set.csv
+
+# Generated runs are ignored by default, except the final lightweight report bundle.
+/runs/*
+!/runs/hope_ids_security_recall90_run/
+!/runs/hope_ids_security_recall90_run/**
+
+# Never commit model checkpoints or archive dumps.
+/runs/**/*.pt
+/runs/**/*.zip
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# Local editor/OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

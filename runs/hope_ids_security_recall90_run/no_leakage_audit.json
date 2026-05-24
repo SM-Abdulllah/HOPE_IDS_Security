@@ -1,0 +1,10 @@
+{
+  "test_label_use": "reporting_metrics_only",
+  "feature_bundle_fit": "cic_train_split_only",
+  "cic_threshold_selection": "cic_validation_only",
+  "cic_calibration_selection": "cic_validation_only",
+  "zero_shot_threshold_selection": "cic_validation_or_label_free_target_positive_rate_only",
+  "unsw_adaptation_threshold_selection": "unsw_validation_only",
+  "unsw_adaptation_calibration_selection": "unsw_validation_only",
+  "known_fixed_issue": "previous versions fit preprocessing on full CIC train before validation split"
+}

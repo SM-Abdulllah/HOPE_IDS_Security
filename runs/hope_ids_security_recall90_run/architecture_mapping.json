@@ -1,0 +1,32 @@
+{
+  "claim_language": "HOPE-inspired tabular adaptation, not an exact HOPE reproduction",
+  "model_type": "hope",
+  "implemented_mapping": {
+    "slow_memory_path": "Stable MLP/input/head weights trained by supervised BCE on CIC and adapted on UNSW.",
+    "medium_fast_memory_paths": "Low-rank residual adapters conditioned on EMA memories at configurable timescales.",
+    "continuum_memory": "Multiple EMA hidden-state memories with distinct decay constants and update frequencies.",
+    "gated_adaptation": "Input-conditioned gates control each memory path when self-modulation is enabled.",
+    "self_modulation": "Input plus current memory state predicts timescale fusion and adaptive residual step size.",
+    "online_adaptation": "Optional label-free evaluation memory updates are available and marked in reports.",
+    "nested_optimizer_approximation": "Optional multi_timescale_adamw adds a slow gradient-memory term."
+  },
+  "explicit_approximations": [
+    "No exact self-referential Titans inner loop is implemented.",
+    "No exact Delta Gradient Descent or Muon/M3 optimizer is reproduced.",
+    "Memory state updates are EMA summaries over tabular batches, not sequence-token parameter updates.",
+    "Evaluation-time online updates are label-free and disabled by default for conservative reporting."
+  ],
+  "baselines": [
+    "extratrees",
+    "histgb",
+    "logreg",
+    "mlp"
+  ],
+  "ablation_switches": {
+    "no_fast_memory": false,
+    "no_multitimescale_memory": false,
+    "no_self_modulation": false,
+    "mlp_baseline": false,
+    "sklearn_baseline": false
+  }
+}

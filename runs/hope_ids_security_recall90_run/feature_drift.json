@@ -1,0 +1,598 @@
+{
+  "cic_train_to_cic_val": {
+    "source": "cic_train",
+    "target": "cic_val",
+    "num_features": 124,
+    "mean_abs_standardized_shift": 0.0049598608165979385,
+    "max_abs_standardized_shift": 0.013972358778119087,
+    "top_shifted_features": [
+      {
+        "name": "log_abs_mean",
+        "source_mean": 8.833904985294794e-08,
+        "target_mean": -0.013972136192023754,
+        "source_std": 0.9999904036521912,
+        "abs_standardized_shift": 0.013972358778119087
+      },
+      {
+        "name": "flow_iat_mean_log1p",
+        "source_mean": -4.999650116133125e-08,
+        "target_mean": -0.013322636485099792,
+        "source_std": 1.0000487565994263,
+        "abs_standardized_shift": 0.013321937061846256
+      },
+      {
+        "name": "duration_log1p",
+        "source_mean": -9.178432236467415e-08,
+        "target_mean": -0.013203139416873455,
+        "source_std": 1.0000065565109253,
+        "abs_standardized_shift": 0.013202960602939129
+      },
+      {
+        "name": "hashed_numeric_36",
+        "source_mean": -7.68713626086992e-09,
+        "target_mean": 0.013203032314777374,
+        "source_std": 1.0000065565109253,
+        "abs_standardized_shift": 0.013202953152358532
+      },
+      {
+        "name": "q25",
+        "source_mean": -3.552952136942622e-07,
+        "target_mean": -0.01319149136543274,
+        "source_std": 1.0003376007080078,
+        "abs_standardized_shift": 0.013186684809625149
+      },
+      {
+        "name": "mean",
+        "source_mean": 1.5229918659542818e-08,
+        "target_mean": -0.013099005445837975,
+        "source_std": 1.0000401735305786,
+        "abs_standardized_shift": 0.01309849414974451
+      },
+      {
+        "name": "sum",
+        "source_mean": 2.5850720675180128e-08,
+        "target_mean": -0.01309898216277361,
+        "source_std": 1.0000401735305786,
+        "abs_standardized_shift": 0.01309848204255104
+      },
+      {
+        "name": "l1_norm",
+        "source_mean": -1.7159617726747456e-08,
+        "target_mean": -0.013099020346999168,
+        "source_std": 1.000040054321289,
+        "abs_standardized_shift": 0.013098479248583317
+      },
+      {
+        "name": "mean_abs",
+        "source_mean": 3.228584954939606e-09,
+        "target_mean": -0.013098997995257378,
+        "source_std": 1.0000401735305786,
+        "abs_standardized_shift": 0.013098474591970444
+      },
+      {
+        "name": "hashed_numeric_17",
+        "source_mean": -1.511381242380594e-08,
+        "target_mean": -0.012478352524340153,
+        "source_std": 0.9999896287918091,
+        "abs_standardized_shift": 0.01247846707701683
+      },
+      {
+        "name": "hashed_numeric_24",
+        "source_mean": -7.976218796557077e-08,
+        "target_mean": -0.012241717427968979,
+        "source_std": 0.9999954700469971,
+        "abs_standardized_shift": 0.012241693213582039
+      },
+      {
+        "name": "hashed_numeric_38",
+        "source_mean": -4.0580425775260665e-07,
+        "target_mean": 0.012229557149112225,
+        "source_std": 1.0000966787338257,
+        "abs_standardized_shift": 0.01222878135740757
+      },
+      {
+        "name": "hashed_numeric_52",
+        "source_mean": -8.524339705218154e-07,
+        "target_mean": 0.012229090556502342,
+        "source_std": 1.0001212358474731,
+        "abs_standardized_shift": 0.012228460051119328
+      },
+      {
+        "name": "fwd_iat_mean_log1p",
+        "source_mean": -4.845361090133338e-08,
+        "target_mean": -0.01221064105629921,
+        "source_std": 0.9998034238815308,
+        "abs_standardized_shift": 0.012212993577122688
+      },
+      {
+        "name": "iat_or_jitter_std_log1p",
+        "source_mean": -3.7665787999685563e-07,
+        "target_mean": -0.012105315923690796,
+        "source_std": 1.0002171993255615,
+        "abs_standardized_shift": 0.012102311477065086
+      },
+      {
+        "name": "bwd_iat_mean_log1p",
+        "source_mean": 1.472743861086201e-06,
+        "target_mean": -0.011673258617520332,
+        "source_std": 0.999843955039978,
+        "abs_standardized_shift": 0.011676552705466747
+      },
+      {
+        "name": "hashed_numeric_32",
+        "source_mean": 1.4777723436054657e-06,
+        "target_mean": -0.011673251166939735,
+        "source_std": 0.999843955039978,
+        "abs_standardized_shift": 0.011676550842821598
+      },
+      {
+        "name": "min",
+        "source_mean": -1.256779455616197e-06,
+        "target_mean": -0.011655306443572044,
+        "source_std": 1.0001745223999023,
+        "abs_standardized_shift": 0.011652017012238503
+      },
+      {
+        "name": "hashed_numeric_12",
+        "source_mean": 2.6938693054034957e-07,
+        "target_mean": 0.011564670130610466,
+        "source_std": 0.9999251365661621,
+        "abs_standardized_shift": 0.011565267108380795
+      },
+      {
+        "name": "hashed_numeric_22",
+        "source_mean": 1.2337093266978627e-06,
+        "target_mean": 0.011283094063401222,
+        "source_std": 0.9998491406440735,
+        "abs_standardized_shift": 0.011283562518656254
+      }
+    ]
+  },
+  "cic_train_to_cic_test": {
+    "source": "cic_train",
+    "target": "cic_test",
+    "num_features": 124,
+    "mean_abs_standardized_shift": 0.13487231731414795,
+    "max_abs_standardized_shift": 0.6952874660491943,
+    "top_shifted_features": [
+      {
+        "name": "hashed_numeric_43",
+        "source_mean": -1.2488290224155207e-07,
+        "target_mean": -0.6953045129776001,
+        "source_std": 1.0000243186950684,
+        "abs_standardized_shift": 0.6952874660491943
+      },
+      {
+        "name": "destination_port_log1p",
+        "source_mean": -2.01412788669586e-07,
+        "target_mean": -0.526599109172821,
+        "source_std": 0.9998688697814941,
+        "abs_standardized_shift": 0.5266680121421814
+      },
+      {
+        "name": "src_window_log1p",
+        "source_mean": 4.7483791121294416e-08,
+        "target_mean": 0.4053080976009369,
+        "source_std": 1.000028371810913,
+        "abs_standardized_shift": 0.40529653429985046
+      },
+      {
+        "name": "rst_flag",
+        "source_mean": -3.310044505155929e-08,
+        "target_mean": -0.4006549119949341,
+        "source_std": 1.0002251863479614,
+        "abs_standardized_shift": 0.40056467056274414
+      },
+      {
+        "name": "hashed_numeric_59",
+        "source_mean": 4.806121367550986e-08,
+        "target_mean": 0.4006549119949341,
+        "source_std": 1.0002251863479614,
+        "abs_standardized_shift": 0.40056464076042175
+      },
+      {
+        "name": "hashed_numeric_17",
+        "source_mean": -1.511381242380594e-08,
+        "target_mean": -0.387282133102417,
+        "source_std": 0.9999896287918091,
+        "abs_standardized_shift": 0.38728612661361694
+      },
+      {
+        "name": "packet_rate_log1p",
+        "source_mean": -5.20534797487926e-08,
+        "target_mean": 0.3807962238788605,
+        "source_std": 0.9999940991401672,
+        "abs_standardized_shift": 0.3807985186576843
+      },
+      {
+        "name": "hashed_numeric_44",
+        "source_mean": 2.6469925273886474e-07,
+        "target_mean": 0.3699197769165039,
+        "source_std": 1.0001181364059448,
+        "abs_standardized_shift": 0.36987581849098206
+      },
+      {
+        "name": "flow_iat_mean_log1p",
+        "source_mean": -4.999650116133125e-08,
+        "target_mean": -0.34995418787002563,
+        "source_std": 1.0000487565994263,
+        "abs_standardized_shift": 0.3499370813369751
+      },
+      {
+        "name": "hashed_numeric_56",
+        "source_mean": 1.026776956791764e-07,
+        "target_mean": 0.34564414620399475,
+        "source_std": 0.9999976754188538,
+        "abs_standardized_shift": 0.34564486145973206
+      },
+      {
+        "name": "negative_fraction",
+        "source_mean": 1.3811750250170007e-06,
+        "target_mean": -0.32125452160835266,
+        "source_std": 0.9999861717224121,
+        "abs_standardized_shift": 0.32126033306121826
+      },
+      {
+        "name": "min",
+        "source_mean": -1.256779455616197e-06,
+        "target_mean": 0.295519083738327,
+        "source_std": 1.0001745223999023,
+        "abs_standardized_shift": 0.2954687774181366
+      },
+      {
+        "name": "hashed_numeric_16",
+        "source_mean": 3.9491180103823353e-08,
+        "target_mean": -0.29423975944519043,
+        "source_std": 0.9999206066131592,
+        "abs_standardized_shift": 0.29426315426826477
+      },
+      {
+        "name": "hashed_numeric_01",
+        "source_mean": 2.9769415377245423e-08,
+        "target_mean": 0.2914498746395111,
+        "source_std": 1.000011682510376,
+        "abs_standardized_shift": 0.2914464473724365
+      },
+      {
+        "name": "hashed_numeric_36",
+        "source_mean": -7.68713626086992e-09,
+        "target_mean": 0.27976784110069275,
+        "source_std": 1.0000065565109253,
+        "abs_standardized_shift": 0.2797659933567047
+      },
+      {
+        "name": "duration_log1p",
+        "source_mean": -9.178432236467415e-08,
+        "target_mean": -0.27976781129837036,
+        "source_std": 1.0000065565109253,
+        "abs_standardized_shift": 0.27976587414741516
+      },
+      {
+        "name": "protocol_number",
+        "source_mean": 4.0157138414542715e-07,
+        "target_mean": -0.2702968716621399,
+        "source_std": 0.9994985461235046,
+        "abs_standardized_shift": 0.27043285965919495
+      },
+      {
+        "name": "hashed_numeric_35",
+        "source_mean": 3.52213795906664e-08,
+        "target_mean": 0.2648794651031494,
+        "source_std": 1.0001225471496582,
+        "abs_standardized_shift": 0.2648469805717468
+      },
+      {
+        "name": "hashed_numeric_63",
+        "source_mean": 8.327004934471915e-07,
+        "target_mean": 0.2625170052051544,
+        "source_std": 1.0000426769256592,
+        "abs_standardized_shift": 0.2625049650669098
+      },
+      {
+        "name": "hashed_numeric_03",
+        "source_mean": -2.084548214043025e-07,
+        "target_mean": -0.261798620223999,
+        "source_std": 0.999902069568634,
+        "abs_standardized_shift": 0.2618240416049957
+      }
+    ]
+  },
+  "cic_train_to_unsw_train": {
+    "source": "cic_train",
+    "target": "unsw_train",
+    "num_features": 124,
+    "mean_abs_standardized_shift": 2379324.75,
+    "max_abs_standardized_shift": 181068352.0,
+    "top_shifted_features": [
+      {
+        "name": "src_ttl",
+        "source_mean": 0.0,
+        "target_mean": 181.06834411621094,
+        "source_std": 0.0,
+        "abs_standardized_shift": 181068352.0
+      },
+      {
+        "name": "dst_ttl",
+        "source_mean": 0.0,
+        "target_mean": 95.72079467773438,
+        "source_std": 0.0,
+        "abs_standardized_shift": 95720792.0
+      },
+      {
+        "name": "hashed_numeric_30",
+        "source_mean": 0.0,
+        "target_mean": -2.219008207321167,
+        "source_std": 0.0,
+        "abs_standardized_shift": 2219008.25
+      },
+      {
+        "name": "ct_srv_src_log1p",
+        "source_mean": 0.0,
+        "target_mean": 1.9183348417282104,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1918334.875
+      },
+      {
+        "name": "ct_srv_dst_log1p",
+        "source_mean": 0.0,
+        "target_mean": 1.855556845664978,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1855556.875
+      },
+      {
+        "name": "hashed_numeric_62",
+        "source_mean": 0.0,
+        "target_mean": -1.7058324813842773,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1705832.5
+      },
+      {
+        "name": "ct_src_ltm_log1p",
+        "source_mean": 0.0,
+        "target_mean": 1.590419054031372,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1590419.0
+      },
+      {
+        "name": "ct_dst_ltm_log1p",
+        "source_mean": 0.0,
+        "target_mean": 1.4670662879943848,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1467066.25
+      },
+      {
+        "name": "state_ttl",
+        "source_mean": 0.0,
+        "target_mean": 1.3683898448944092,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1368389.875
+      },
+      {
+        "name": "hashed_numeric_26",
+        "source_mean": 0.0,
+        "target_mean": -1.2016736268997192,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1201673.625
+      },
+      {
+        "name": "hashed_numeric_18",
+        "source_mean": 0.0,
+        "target_mean": -1.0107529163360596,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1010752.9375
+      },
+      {
+        "name": "src_loss_log1p",
+        "source_mean": 0.0,
+        "target_mean": 0.8218363523483276,
+        "source_std": 0.0,
+        "abs_standardized_shift": 821836.375
+      },
+      {
+        "name": "dst_loss_log1p",
+        "source_mean": 0.0,
+        "target_mean": 0.7697720527648926,
+        "source_std": 0.0,
+        "abs_standardized_shift": 769772.0625
+      },
+      {
+        "name": "hashed_numeric_31",
+        "source_mean": 0.0,
+        "target_mean": -0.42780986428260803,
+        "source_std": 0.0,
+        "abs_standardized_shift": 427809.875
+      },
+      {
+        "name": "hashed_numeric_27",
+        "source_mean": 0.0,
+        "target_mean": -0.4213787317276001,
+        "source_std": 0.0,
+        "abs_standardized_shift": 421378.71875
+      },
+      {
+        "name": "hashed_numeric_13",
+        "source_mean": 0.0,
+        "target_mean": 0.38278254866600037,
+        "source_std": 0.0,
+        "abs_standardized_shift": 382782.5625
+      },
+      {
+        "name": "hashed_numeric_06",
+        "source_mean": 0.0,
+        "target_mean": -0.32642796635627747,
+        "source_std": 0.0,
+        "abs_standardized_shift": 326427.96875
+      },
+      {
+        "name": "hashed_numeric_33",
+        "source_mean": 0.0,
+        "target_mean": 0.2955576181411743,
+        "source_std": 0.0,
+        "abs_standardized_shift": 295557.625
+      },
+      {
+        "name": "hashed_numeric_41",
+        "source_mean": 0.0,
+        "target_mean": -0.23494267463684082,
+        "source_std": 0.0,
+        "abs_standardized_shift": 234942.671875
+      },
+      {
+        "name": "hashed_numeric_04",
+        "source_mean": 0.0,
+        "target_mean": 0.12219898402690887,
+        "source_std": 0.0,
+        "abs_standardized_shift": 122198.984375
+      }
+    ]
+  },
+  "cic_train_to_unsw_test": {
+    "source": "cic_train",
+    "target": "unsw_test",
+    "num_features": 124,
+    "mean_abs_standardized_shift": 2230711.0,
+    "max_abs_standardized_shift": 179426352.0,
+    "top_shifted_features": [
+      {
+        "name": "src_ttl",
+        "source_mean": 0.0,
+        "target_mean": 179.4263458251953,
+        "source_std": 0.0,
+        "abs_standardized_shift": 179426352.0
+      },
+      {
+        "name": "dst_ttl",
+        "source_mean": 0.0,
+        "target_mean": 79.2051010131836,
+        "source_std": 0.0,
+        "abs_standardized_shift": 79205104.0
+      },
+      {
+        "name": "hashed_numeric_30",
+        "source_mean": 0.0,
+        "target_mean": -2.2746362686157227,
+        "source_std": 0.0,
+        "abs_standardized_shift": 2274636.25
+      },
+      {
+        "name": "ct_srv_src_log1p",
+        "source_mean": 0.0,
+        "target_mean": 1.8689218759536743,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1868921.875
+      },
+      {
+        "name": "ct_srv_dst_log1p",
+        "source_mean": 0.0,
+        "target_mean": 1.8259048461914062,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1825904.875
+      },
+      {
+        "name": "ct_src_ltm_log1p",
+        "source_mean": 0.0,
+        "target_mean": 1.651242733001709,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1651242.75
+      },
+      {
+        "name": "ct_dst_ltm_log1p",
+        "source_mean": 0.0,
+        "target_mean": 1.5315111875534058,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1531511.25
+      },
+      {
+        "name": "hashed_numeric_62",
+        "source_mean": 0.0,
+        "target_mean": -1.5296590328216553,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1529659.0
+      },
+      {
+        "name": "state_ttl",
+        "source_mean": 0.0,
+        "target_mean": 1.3013666868209839,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1301366.75
+      },
+      {
+        "name": "hashed_numeric_26",
+        "source_mean": 0.0,
+        "target_mean": -1.2604717016220093,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1260471.75
+      },
+      {
+        "name": "hashed_numeric_18",
+        "source_mean": 0.0,
+        "target_mean": -1.0063230991363525,
+        "source_std": 0.0,
+        "abs_standardized_shift": 1006323.125
+      },
+      {
+        "name": "dst_loss_log1p",
+        "source_mean": 0.0,
+        "target_mean": 0.7677296996116638,
+        "source_std": 0.0,
+        "abs_standardized_shift": 767729.6875
+      },
+      {
+        "name": "src_loss_log1p",
+        "source_mean": 0.0,
+        "target_mean": 0.7631237506866455,
+        "source_std": 0.0,
+        "abs_standardized_shift": 763123.75
+      },
+      {
+        "name": "hashed_numeric_27",
+        "source_mean": 0.0,
+        "target_mean": -0.40109679102897644,
+        "source_std": 0.0,
+        "abs_standardized_shift": 401096.78125
+      },
+      {
+        "name": "hashed_numeric_31",
+        "source_mean": 0.0,
+        "target_mean": -0.38082459568977356,
+        "source_std": 0.0,
+        "abs_standardized_shift": 380824.59375
+      },
+      {
+        "name": "hashed_numeric_13",
+        "source_mean": 0.0,
+        "target_mean": 0.359347403049469,
+        "source_std": 0.0,
+        "abs_standardized_shift": 359347.40625
+      },
+      {
+        "name": "hashed_numeric_06",
+        "source_mean": 0.0,
+        "target_mean": -0.3236106336116791,
+        "source_std": 0.0,
+        "abs_standardized_shift": 323610.625
+      },
+      {
+        "name": "hashed_numeric_33",
+        "source_mean": 0.0,
+        "target_mean": 0.28689640760421753,
+        "source_std": 0.0,
+        "abs_standardized_shift": 286896.40625
+      },
+      {
+        "name": "hashed_numeric_41",
+        "source_mean": 0.0,
+        "target_mean": -0.24527224898338318,
+        "source_std": 0.0,
+        "abs_standardized_shift": 245272.25
+      },
+      {
+        "name": "hashed_numeric_04",
+        "source_mean": 0.0,
+        "target_mean": 0.11832691729068756,
+        "source_std": 0.0,
+        "abs_standardized_shift": 118326.9140625
+      }
+    ]
+  }
+}

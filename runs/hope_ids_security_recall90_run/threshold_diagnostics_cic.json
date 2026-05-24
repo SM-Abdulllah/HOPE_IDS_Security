@@ -1,0 +1,148 @@
+{
+  "selection_data": "validation_only",
+  "policies": [
+    "mcc",
+    "f1",
+    "balanced_accuracy",
+    "youden",
+    "fixed_0.5"
+  ],
+  "recall_targets": [
+    0.8,
+    0.9
+  ],
+  "operating_points": [
+    {
+      "name": "mcc",
+      "selection_source": "validation_metric",
+      "threshold": 0.8410251256281407,
+      "selection_score": 0.39987129161058854,
+      "validation_metrics": {
+        "accuracy": 0.78175,
+        "balanced_accuracy": 0.6175466325860698,
+        "precision": 0.9087389380530974,
+        "recall": 0.24463966646813579,
+        "f1": 0.38549976536837166,
+        "mcc": 0.39987129161058854,
+        "threshold": 0.8410251256281407,
+        "roc_auc": 0.6927841399586131,
+        "pr_auc": 0.5651442870527204
+      },
+      "predicted_positive_rate": 0.07533333333333334,
+      "fallback_applied": 0.0
+    },
+    {
+      "name": "f1",
+      "selection_source": "validation_metric",
+      "threshold": 0.417251256281407,
+      "selection_score": 0.4763599115855302,
+      "validation_metrics": {
+        "accuracy": 0.5952916666666667,
+        "balanced_accuracy": 0.614411277169175,
+        "precision": 0.37336262993323754,
+        "recall": 0.6578320428826683,
+        "f1": 0.4763599115855302,
+        "mcc": 0.205464651369424,
+        "threshold": 0.417251256281407,
+        "roc_auc": 0.6927841399586131,
+        "pr_auc": 0.5651442870527204
+      },
+      "predicted_positive_rate": 0.49304166666666666,
+      "fallback_applied": 0.0
+    },
+    {
+      "name": "balanced_accuracy",
+      "selection_source": "validation_metric",
+      "threshold": 0.5651959798994974,
+      "selection_score": 0.6372814960084544,
+      "validation_metrics": {
+        "accuracy": 0.7645416666666667,
+        "balanced_accuracy": 0.6372814960084544,
+        "precision": 0.6473844450595073,
+        "recall": 0.34827278141751045,
+        "f1": 0.45289960305934746,
+        "mcc": 0.3446742420026884,
+        "threshold": 0.5651959798994974,
+        "roc_auc": 0.6927841399586131,
+        "pr_auc": 0.5651442870527204
+      },
+      "predicted_positive_rate": 0.15054166666666666,
+      "fallback_applied": 0.0
+    },
+    {
+      "name": "youden",
+      "selection_source": "validation_metric",
+      "threshold": 0.5651959798994974,
+      "selection_score": 0.2745629920169087,
+      "validation_metrics": {
+        "accuracy": 0.7645416666666667,
+        "balanced_accuracy": 0.6372814960084544,
+        "precision": 0.6473844450595073,
+        "recall": 0.34827278141751045,
+        "f1": 0.45289960305934746,
+        "mcc": 0.3446742420026884,
+        "threshold": 0.5651959798994974,
+        "roc_auc": 0.6927841399586131,
+        "pr_auc": 0.5651442870527204
+      },
+      "predicted_positive_rate": 0.15054166666666666,
+      "fallback_applied": 0.0
+    },
+    {
+      "name": "fixed_0.5",
+      "selection_source": "constant",
+      "threshold": 0.5,
+      "validation_metrics": {
+        "accuracy": 0.742375,
+        "balanced_accuracy": 0.6360484428650803,
+        "precision": 0.5559051814558422,
+        "recall": 0.39458010720667064,
+        "f1": 0.4615518592702256,
+        "mcc": 0.3061645841640664,
+        "threshold": 0.5,
+        "roc_auc": 0.6927841399586131,
+        "pr_auc": 0.5651442870527204
+      },
+      "predicted_positive_rate": 0.198625,
+      "fallback_applied": 0.0
+    },
+    {
+      "name": "fixed_recall_0.80",
+      "selection_source": "validation_recall_target",
+      "threshold": 0.39719095477386934,
+      "selection_score": 0.3346056762913255,
+      "validation_metrics": {
+        "accuracy": 0.4962916666666667,
+        "balanced_accuracy": 0.5919716258906494,
+        "precision": 0.3346056762913255,
+        "recall": 0.809261465157832,
+        "f1": 0.473452676510301,
+        "mcc": 0.1765555257399966,
+        "threshold": 0.39719095477386934,
+        "roc_auc": 0.6927841399586131,
+        "pr_auc": 0.5651442870527204
+      },
+      "predicted_positive_rate": 0.6767916666666667,
+      "fallback_applied": 0.0
+    },
+    {
+      "name": "fixed_recall_0.90",
+      "selection_source": "validation_recall_target",
+      "threshold": 0.35456281407035173,
+      "selection_score": 0.31789573061995174,
+      "validation_metrics": {
+        "accuracy": 0.43083333333333335,
+        "balanced_accuracy": 0.5750208581468207,
+        "precision": 0.31789573061995174,
+        "recall": 0.902471709350804,
+        "f1": 0.4701729889069894,
+        "mcc": 0.16667103369965017,
+        "threshold": 0.35456281407035173,
+        "roc_auc": 0.6927841399586131,
+        "pr_auc": 0.5651442870527204
+      },
+      "predicted_positive_rate": 0.7944166666666667,
+      "fallback_applied": 0.0
+    }
+  ]
+}

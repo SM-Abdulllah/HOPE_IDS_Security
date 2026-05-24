@@ -1,0 +1,6 @@
+{
+  "transfer_adaptation_barplot": "runs\\hope_ids_security_recall90_run\\transfer_adaptation_barplot.png",
+  "cic_probability_histogram": "runs\\hope_ids_security_recall90_run\\cic_probability_histogram.png",
+  "unsw_zero_shot_probability_histogram": "runs\\hope_ids_security_recall90_run\\unsw_zero_shot_probability_histogram.png",
+  "unsw_finetuned_probability_histogram": "runs\\hope_ids_security_recall90_run\\unsw_finetuned_probability_histogram.png"
+}

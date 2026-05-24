@@ -1,0 +1,8 @@
+{
+  "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "numpy_version": "2.4.3",
+  "torch_version": "2.10.0+cpu",
+  "sklearn_version": "1.8.0",
+  "cuda_available": false
+}
