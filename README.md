@@ -1,16 +1,16 @@
-# HOPE-Inspired Tabular IDS
+HOPE-Inspired Tabular IDS
 
-Laptop-ready research code for binary intrusion detection under distribution shift.
+Research code for binary intrusion detection under distribution shift.
 
 This project is designed for the Panopticon Protocol paper narrative:
 
 > Static IDS models can show useful ranking signal, but thresholding and calibration often degrade under dataset shift. A HOPE-inspired multi-timescale adaptive memory model offers a practical way to study robustness and adaptation without claiming exact reproduction of Google's HOPE/Nested Learning implementation.
 
-## Important Claim Boundary
+Important Claim Boundary
 
-Use the phrase **"HOPE-inspired tabular adaptation"** for this code.
+Use the phrase HOPE-inspired tabular adaptation for this code.
 
-This is **not** an exact HOPE reproduction. The original Nested Learning / HOPE paper is a sequence-model architecture built around self-referential learning modules, continuum memory systems, and nested optimization. This repo implements practical tabular analogues:
+This is not an exact HOPE reproduction. The original Nested Learning / HOPE paper is a sequence-model architecture built around self-referential learning modules, continuum memory systems, and nested optimization. This repo implements practical tabular analogues:
 
 - stable MLP parameters as slow memory;
 - low-rank residual adapters as fast memory paths;
@@ -19,9 +19,9 @@ This is **not** an exact HOPE reproduction. The original Nested Learning / HOPE 
 - optional label-free online memory state updates during evaluation;
 - optional multi-timescale AdamW-style optimizer as a lightweight nested-optimizer approximation.
 
-It does **not** implement exact self-referential Titans, exact Delta Gradient Descent, exact M3/Muon, or token-level HOPE memory updates.
+It does not implement exact self-referential Titans, exact Delta Gradient Descent, exact M3/Muon, or token-level HOPE memory updates.
 
-## Protocol
+Protocol
 
 Binary labels:
 
@@ -43,7 +43,7 @@ Experiment flow:
 
 Test labels are not used for training, calibration, threshold tuning, feature selection, model selection, or early stopping.
 
-## Feature Modes
+Feature Modes
 
 `--feature-mode schema_summary`
 
@@ -69,13 +69,13 @@ Uses raw numeric columns from the CIC train split and aligns validation/test fra
 
 Uses only the stable numeric hash sketch. This is a compact cross-schema ablation.
 
-## Install
+Install
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Recommended Laptop Run
+Recommended Laptop Run
 
 PowerShell:
 
@@ -107,7 +107,7 @@ python train.py ^
   --cpu
 ```
 
-## Faster Sanity Run
+Faster Sanity Run
 
 ```powershell
 python train.py `
@@ -126,7 +126,7 @@ python train.py `
   --cpu
 ```
 
-## Baseline Commands
+Baseline Commands
 
 Run each baseline with the same splits, feature mode, calibration, threshold policy, and output format as the HOPE-inspired model.
 
@@ -188,7 +188,7 @@ python train.py `
   --cpu
 ```
 
-## Ablation Commands
+Ablation Commands
 
 Full HOPE-inspired model:
 
@@ -327,7 +327,7 @@ python train.py `
 
 Treat online-memory results as a separate transductive/streaming setting, not the primary conservative zero-shot score.
 
-## Multi-Seed Runs
+Multi-Seed Runs
 
 Top-tier claims should use stability across seeds, not a single lucky run.
 
@@ -350,7 +350,7 @@ This writes one folder per seed plus:
 - `mean_std_summary.csv`
 - `mean_std_summary.json`
 
-## Key Options
+Key Options
 
 - `--threshold-metric recall_0.90|recall_0.80|f1|mcc|balanced_accuracy|youden|fixed_0.5`
 - `--threshold-policies mcc f1 balanced_accuracy youden fixed_0.5`
@@ -374,7 +374,7 @@ This writes one folder per seed plus:
 
 Default thresholding uses a validation-selected 0.90 recall operating point because this IDS setting should avoid silently collapsing to near-zero attack predictions. MCC, F1, balanced accuracy, Youden, fixed-threshold, and fixed-recall operating points are still exported for paper tables. Ranking metrics are always reported separately from thresholded metrics.
 
-## Outputs
+Outputs
 
 Each run writes:
 
@@ -425,7 +425,7 @@ Reports include:
 - collapse detection
 - ranking metrics separate from thresholded metrics
 
-## No-Leakage Protocol
+No-Leakage Protocol
 
 The current protocol is designed so that:
 
@@ -441,7 +441,7 @@ The current protocol is designed so that:
 
 The run writes `no_leakage_audit.json` so this protocol is explicit in each result folder.
 
-## Interpretation for the Paper
+Interpretation for the Paper
 
 Use CIC test as primary in-domain validation. Use UNSW zero-shot as the distribution-shift stress test. A zero-shot collapse or calibration failure should not be hidden; it supports the Panopticon Protocol argument that static IDS decisions can fail under changing environments.
 
@@ -449,7 +449,7 @@ The UNSW fine-tuned result should be interpreted as adaptive recovery: the model
 
 Ablations should be reported as evidence, not decoration. If full HOPE-inspired memory beats the MLP and component ablations on transfer/adaptation metrics, it strengthens the adaptive-memory argument. If an ablation wins on some metric, report it honestly and discuss the tradeoff between ranking, calibration, recall, and false positives.
 
-## Safe Claims
+Safe Claims
 
 Safe:
 
@@ -465,7 +465,7 @@ Unsafe unless future evidence supports it:
 - "UNSW fine-tuned test results prove zero-shot robustness."
 - "A single seed is sufficient evidence for a top-tier claim."
 
-## Limitations
+Limitations
 
 - CIC and UNSW have different schemas and attack distributions, so zero-shot transfer is intentionally difficult.
 - `dataset_specific_with_alignment` may improve in-domain CIC but can weaken cross-dataset transfer.
@@ -473,7 +473,7 @@ Unsafe unless future evidence supports it:
 - Sklearn adaptation baselines retrain on UNSW train rather than warm-starting from CIC.
 - Online memory updates during evaluation are a separate streaming setting and should not be mixed with conservative zero-shot results.
 
-## Top-Tier Checklist
+Top-Tier Checklist
 
 Before making a strong paper claim, answer these from the generated summaries:
 
@@ -486,7 +486,7 @@ Before making a strong paper claim, answer these from the generated summaries:
 - Are zero-shot and fine-tuned results interpreted separately?
 - Are claims limited to what the evidence supports?
 
-## Recommended Experiment Sequence
+Recommended Experiment Sequence
 
 1. Run one tiny smoke test after code changes.
 2. Run full baselines with `hybrid_summary_numeric`.
